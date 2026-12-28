@@ -133,6 +133,37 @@ Doc for easy phone access ("Life OS - Autism-Friendly Date Night Ideas").
   (via Wimbledon) and Ealing.
   https://www.strawberryhillhouse.org.uk/visit-us/
 
+### Week 9, 2026-12-28
+Note: the weekly Routine didn't fire or deliver between Week 8 (24 Aug) and
+today, a four-month gap. Picking straight back up rather than backfilling
+the missed weeks, all three checked fresh for winter opening hours.
+- Kenwood House (Hampstead): FREE entry (English Heritage), open daily
+  10am to 4pm in winter, last entry 3.30pm. A grand Georgian mansion on
+  Hampstead Heath with a genuinely world-class, free art collection
+  (Vermeer's "The Guitar Player", Rembrandt's self-portrait), a Robert
+  Adam library, generally calm away from weekend peaks. Further north
+  than anywhere else on this list, included anyway as this week's
+  "exceptionally interesting" pick. Hours vary close to Christmas and New
+  Year, worth a quick check of the official page before travelling.
+  https://www.english-heritage.org.uk/visit/places/kenwood/
+- London Museum (Smithfield): FREE general admission (donations welcome),
+  open 10am to 6pm Sunday to Thursday, 10am to 11pm Friday and Saturday.
+  Brand new, only opened 28 November 2026, London's history museum
+  reborn inside Smithfield's restored Victorian General Market building.
+  Booking a free timed slot in advance is recommended while it's newly
+  open. Central, a straightforward tube ride from both Mitcham and
+  Ealing.
+  https://www.londonmuseum.org.uk/
+- Orleans House Gallery (Twickenham): FREE (donations welcome), open
+  Tuesday to Sunday, 10am to 5pm, last entry 4.45pm, closed Mondays
+  except bank holidays. A restored baroque Octagon Room overlooking the
+  Thames, changing art exhibitions, a quiet riverside garden and cafe.
+  The Octagon Room is occasionally closed for private events, worth a
+  quick check before travelling. A similar journey to last time's
+  Strawberry Hill House, a direct train from Mitcham (via Wimbledon) and
+  from Ealing.
+  https://www.orleanshousegallery.org/visit/your-visit/
+
 ## Format template for new entries
 
 ```
